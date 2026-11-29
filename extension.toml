@@ -1,8 +1,8 @@
 [extension]
 id = "antigravity"
 name = "Antigravity CLI"
-version = "0.2.0"
-node = ">=0.6,<1"
+version = "0.3.0"
+node = ">=0.6.2,<1"
 publisher = "aurelio"
 summary = "Google's Antigravity CLI (agy): one headless run per wake, in an isolated home."
 
@@ -19,6 +19,9 @@ asset = "antigravity"
 
 [harness.sign_in]
 how = "agy, once, in a terminal on the machine"
+# `pointman antigravity add` runs agy alone: it has no sign-in flag, and signs in from its own prompt.
+args = []
+again = "type /logout, then /login"
 files = [".gemini/antigravity-cli/antigravity-oauth-token"]
 # Shared by every machine, and stored again only when this changes: agy refreshes its access token
 # about hourly and keeps the same refresh token.
