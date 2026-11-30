@@ -6,8 +6,10 @@ Repository: `pointman-ai/pointman-antigravity`. Requires a Pointman node with th
 
 ## Sign in once
 
-Run `agy` once in a terminal on any machine and sign in with your Google account
-(AI Pro or Ultra quota). On its terms screen, Tab moves to the buttons.
+Type `/antigravity add` in the app (or run `pointman antigravity add` on the machine):
+it opens agy in a terminal there, and you sign in with your Google account
+(AI Pro or Ultra quota). Signed in already: `/antigravity add --again`, then type
+`/logout`, then `/login`. On its terms screen, Tab moves to the buttons.
 
 agy keeps that sign-in in `~/.gemini/antigravity-cli/antigravity-oauth-token`.
 Before each run the node copies that one file, owner-only, into the agent's own
